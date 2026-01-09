@@ -1,0 +1,190 @@
+{
+  "How does loan margin step up or down based on ESG performance?": {
+    "primary": ["sllp-2025", "sllp-guidance-2025"],
+    "confidence": [92, 87],
+    "reasons": {
+      "sllp-2025": [
+        "Why relevant: Your query focuses on ESG pricing mechanics. This document defines how margin ratchets link to KPI/SPT performance outcomes.",
+        "How to use it: Reference Section 2-3 when calibrating step-up/step-down grids for sustainability-linked facilities.",
+        "Document context: Market principles — suitable for term sheets, credit memos, and client materials."
+      ],
+      "sllp-guidance-2025": [
+        "Why relevant: Provides implementation details for margin adjustment mechanisms referenced in SLLP.",
+        "How to use it: Use Section 4-5 to draft detailed margin ratchet language for loan documentation.",
+        "Document context: Implementation guidance — translates principles into contract clauses."
+      ]
+    },
+    "key_sections": {
+      "sllp-2025": {
+        "focus_areas": [
+          "Section 2: Margin triggers — defines pricing risk parameters",
+          "Section 3: SPT calibration — impacts eligibility criteria",
+          "Annex A: Pricing grids — use for term sheet drafting"
+        ],
+        "considerations": [
+          "Verify SPT ambition vs. client baseline",
+          "Check reporting frequency with ESG cycles",
+          "Consider margin impact on facility economics"
+        ]
+      }
+    }
+  },
+  "Use of proceeds requirements for green loans": {
+    "primary": ["glp-2025", "green-framework-2023"],
+    "confidence": [92, 84],
+    "reasons": {
+      "glp-2025": [
+        "Why relevant: Defines core use-of-proceeds requirements for Green Loan classification.",
+        "How to use it: Map borrower capex pipeline against GLP-compliant project categories.",
+        "Document context: Foundational principles — required for Green Loan structuring."
+      ],
+      "green-framework-2023": [
+        "Why relevant: Explains how to codify use-of-proceeds in borrower frameworks.",
+        "How to use it: Follow templates to draft framework documents for policies and disclosure.",
+        "Document context: Implementation guide — operationalizes GLP requirements."
+      ]
+    },
+    "key_sections": {
+      "glp-2025": {
+        "focus_areas": [
+          "Section 1: Eligible categories — defines qualifying activities",
+          "Section 2: Allocation tracking — explains monitoring requirements",
+          "Annex B: Environmental objectives — links to climate goals"
+        ],
+        "considerations": [
+          "Ensure clear environmental benefits",
+          "Verify internal tracking capabilities",
+          "Consider project size materiality"
+        ]
+      }
+    }
+  },
+  "What are external review requirements for green and sustainability-linked loans?": {
+    "primary": ["external-review-2024"],
+    "confidence": [96],
+    "reasons": {
+      "external-review-2024": [
+        "Why relevant: Your query addresses compliance requirements for ESG loan verification and third-party assessment standards.",
+        "How to use it: Reference Section 3-4 when scoping external review mandates and defining reviewer qualifications for deal documentation.",
+        "Document context: Regulatory guidance — essential for structuring compliant green and SLL transactions."
+      ]
+    },
+    "key_sections": {
+      "external-review-2024": {
+        "focus_areas": [
+          "Section 3: Review scope and standards — defines what external reviewers must verify",
+          "Section 4: Reviewer qualifications — sets professional standards for third-party assessors",
+          "Section 5: Reporting requirements — specifies disclosure expectations for review outcomes"
+        ],
+        "considerations": [
+          "Determine if Second Party Opinion (SPO) or verification is required",
+          "Assess reviewer independence and credentials",
+          "Confirm review timing aligns with transaction milestones",
+          "Consider ongoing vs. pre-issuance review requirements"
+        ]
+      }
+    }
+  },
+  "What criteria should we use to select KPIs for a sustainability-linked loan?": {
+    "primary": ["kpi-materiality-2022", "sllp-guidance-2025"],
+    "confidence": [94, 88],
+    "reasons": {
+      "kpi-materiality-2022": [
+        "Topic match: Sets out KPI materiality and sector-relevant metrics",
+        "Use case: Choose KPIs that withstand lender and regulator scrutiny",
+        "Document type: Best-practice note for KPI selection"
+      ],
+      "sllp-guidance-2025": [
+        "Topic match: Details KPI quality tests and selection criteria",
+        "Use case: Align KPI set with borrower strategy and data availability",
+        "Document type: Framework guidance for KPI due diligence"
+      ]
+    }
+  },
+  "How ambitious do SPTs need to be in SLL structures?": {
+    "primary": ["sllp-2025", "sllp-guidance-2025"],
+    "confidence": [91, 86],
+    "reasons": {
+      "sllp-2025": [
+        "Topic match: States core requirements for SPT ambition",
+        "Use case: Benchmark SPT paths against market goals",
+        "Document type: Principles for SPT calibration"
+      ],
+      "sllp-guidance-2025": [
+        "Topic match: Provides practical tests for SPT robustness",
+        "Use case: Evidence SPTs exceed business-as-usual",
+        "Document type: Detailed guidance for SPT setting"
+      ]
+    }
+  },
+  "Reporting and verification requirements for sustainability-linked loans": {
+    "primary": ["sllp-guidance-2025", "external-review-2024"],
+    "confidence": [93, 85],
+    "reasons": {
+      "sllp-guidance-2025": [
+        "Topic match: Sets SLL reporting and disclosure expectations",
+        "Use case: Define information covenants and ESG reporting",
+        "Document type: Guidance for monitoring and compliance"
+      ],
+      "external-review-2024": [
+        "Topic match: Describes external verification roles and standards",
+        "Use case: Specify SPO scope and frequency",
+        "Document type: Review framework for banks and reviewers"
+      ]
+    }
+  },
+  "How to structure SLLs for fund finance transactions?": {
+    "primary": ["fund-finance-guide-2024"],
+    "confidence": [95],
+    "reasons": {
+      "fund-finance-guide-2024": [
+        "Topic match: Applies SLLP to subscription and NAV facilities",
+        "Use case: Design fund-level KPI/SPT structures",
+        "Document type: Thematic guide for fund finance"
+      ]
+    }
+  },
+  "What are the core components of a green loan under LMA standards?": {
+    "primary": ["glp-2025", "glp-guidance-2025"],
+    "confidence": [94, 89],
+    "reasons": {
+      "glp-2025": [
+        "Topic match: Sets core Green Loan classification components",
+        "Use case: Determine if facility qualifies for labeling",
+        "Document type: Principles for green lending eligibility"
+      ],
+      "glp-guidance-2025": [
+        "Topic match: Interprets GLP components in practice",
+        "Use case: Translate GLP into approval memos",
+        "Document type: Application guidance for structuring"
+      ]
+    }
+  },
+  "What should be included in a Green Loan Framework for a corporate borrower?": {
+    "primary": ["green-framework-2023", "glp-guidance-2025"],
+    "confidence": [93, 87],
+    "reasons": {
+      "green-framework-2023": [
+        "Topic match: Describes corporate Green Loan Framework sections",
+        "Use case: Structure framework around project selection",
+        "Document type: Guide for borrower-level policies"
+      ],
+      "glp-guidance-2025": [
+        "Topic match: Links GLP to borrower frameworks",
+        "Use case: Check alignment with LMA standards",
+        "Document type: Interpretive guidance for drafting"
+      ]
+    }
+  },
+  "When do we need an external review for ESG loans and what standards apply?": {
+    "primary": ["external-review-2024"],
+    "confidence": [96],
+    "reasons": {
+      "external-review-2024": [
+        "Topic match: Clarifies when external review is expected",
+        "Use case: Decide on SPO or verification scope",
+        "Document type: Guidance on reviewer roles"
+      ]
+    }
+  }
+}

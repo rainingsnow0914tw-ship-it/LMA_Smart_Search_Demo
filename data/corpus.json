@@ -1,0 +1,83 @@
+[
+  {
+    "id": "sllp-2025",
+    "title": "Sustainability-Linked Loan Principles (SLLP)",
+    "date": "March 2025",
+    "summary": "Outlines the core structure and principles of SLLs, including how predefined KPIs and SPTs link borrower sustainability performance to loan terms such as margin adjustments.",
+    "category": "Principles",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["SLL", "sustainability", "KPI", "SPT", "margin", "ESG", "performance", "sustainability-linked"]
+  },
+  {
+    "id": "sllp-guidance-2025",
+    "title": "Guidance on Sustainability-Linked Loan Principles",
+    "date": "March 2025",
+    "summary": "Provides practical guidance for implementing SLLP, covering KPI selection, SPT calibration, term design, reporting, and verification to standardize market practices.",
+    "category": "Guidance - SLL",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["guidance", "KPI", "selection", "SPT", "reporting", "verification", "sustainability"]
+  },
+  {
+    "id": "sll-insights-2025",
+    "title": "Sustainability-Linked Loans - When Finance Rewards Sustainability Performance",
+    "date": "June 2025",
+    "summary": "Presents market insights on SLLs in narrative form, explaining how linking loan terms to sustainability performance serves as a tool for dialogue and incentive design between finance and corporates.",
+    "category": "Insights - SLL",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["SLL", "market", "insights", "finance", "sustainability", "performance", "incentive"]
+  },
+  {
+    "id": "fund-finance-guide-2024",
+    "title": "A Guide to the Application of the Sustainability-Linked Loan Principles in Fund Finance",
+    "date": "March 2024",
+    "summary": "Explains how to apply SLLP in fund finance structures, particularly addressing fund-level KPI and SPT design, data availability, and coordination challenges.",
+    "category": "Guide - SLL / Fund Finance",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["fund", "finance", "SLL", "KPI", "SPT", "fund-level", "sustainability"]
+  },
+  {
+    "id": "kpi-materiality-2022",
+    "title": "KPI Selection: A Matter of Materiality",
+    "date": "June 2022",
+    "summary": "Focuses on KPI selection, explaining why KPIs must be material to the borrower's business and how to address market and media scrutiny of KPI reasonableness.",
+    "category": "Article - SLL KPI",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["KPI", "selection", "materiality", "criteria", "sustainability", "borrower"]
+  },
+  {
+    "id": "glp-2025",
+    "title": "Green Loan Principles (GLP)",
+    "date": "February 2023",
+    "summary": "Defines green loans and outlines the four core components: use of proceeds, project evaluation and selection, proceeds management, and reporting.",
+    "category": "Principles - Green Loan",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["green", "loan", "principles", "GLP", "use", "proceeds", "reporting"]
+  },
+  {
+    "id": "glp-guidance-2025",
+    "title": "Guidance on Green Loan Principles",
+    "date": "March 2025",
+    "summary": "Provides practical guidance on each GLP component, helping market participants adopt consistent approaches in green project definition, information disclosure, and ongoing reporting.",
+    "category": "Guidance - Green Loan",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["green", "loan", "guidance", "GLP", "project", "reporting", "disclosure"]
+  },
+  {
+    "id": "green-framework-2023",
+    "title": "Introduction to Green Loan Frameworks",
+    "date": "December 2023",
+    "summary": "Introduces the Green Loan Framework concept with example structures, helping borrowers establish project scope, selection criteria, and reporting mechanisms.",
+    "category": "Intro / Framework - Green Loan",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["green", "loan", "framework", "borrower", "structure", "corporate"]
+  },
+  {
+    "id": "external-review-2024",
+    "title": "External Review Guidance For Green, Social,and Sustainability-Linked Loans",
+    "date": "January 2024",
+    "summary": "Provides professional and ethical standards for external review providers, explaining the role and reporting requirements of third-party assessment in green, social, and SLL transactions.",
+    "category": "Guidance - External Review",
+    "url": "https://www.lma.eu.com/sustainable-lending/resources",
+    "keywords": ["external", "review", "verification", "ESG", "third-party", "green", "SLL"]
+  }
+]

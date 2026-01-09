@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMA Smart Search</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>🔍 LMA Smart Search</h1>
+      <p class="subtitle">Semantic search for loan documentation</p>
+    </div>
+
+    <!-- Search Box -->
+    <div class="search-box">
+      <input 
+        type="text" 
+        id="queryInput" 
+        placeholder="e.g., How does margin adjust based on ESG performance?"
+        autocomplete="off"
+      />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Example Queries -->
+    <div class="examples">
+      <p class="examples-title">Try these queries:</p>
+      <button class="example-btn">How does loan margin step up or down based on ESG performance?</button>
+      <button class="example-btn">Use of proceeds requirements for green loans</button>
+      <button class="example-btn">What are external review requirements for green and sustainability-linked loans?</button>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loadingState" class="hidden">
+      <div class="spinner"></div>
+      <p>Searching documents...</p>
+    </div>
+
+    <!-- Results Container -->
+    <div id="resultsContainer" class="hidden">
+      <div class="results-header">
+        <h2>Results</h2>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <div id="resultsList"></div>
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden">
+      <div class="empty-icon">📄</div>
+      <p>No results found. Try rephrasing your query or use different keywords.</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>Built for LMA EDGE Hackathon 2025</p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="utils/search-engine.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
