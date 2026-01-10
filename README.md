@@ -1,7 +1,7 @@
 # LMA Smart Search
 
 > **Demo Video:** https://youtu.be/nGsZOQikvAU  
-> **Pitch Deck:** https://drive.google.com/file/d/1s-iMK0ELSPbJqKYtgFxrMOVp73xfy1ri/view?usp=sharing
+> **Pitch Deck:** https://drive.google.com/drive/folders/14mO2gwhOG9DxSYo5GEHTHzWPbrz61pCr?usp=sharing
 
 ## 🎯 FOR LMA EDGE HACKATHON JUDGES
 
